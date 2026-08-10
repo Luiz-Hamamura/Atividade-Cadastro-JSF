@@ -19,10 +19,6 @@ Projeto desenvolvido para estudo do framework **JavaServer Faces (JSF)**, com o 
 * Processamento de dados através de Managed Beans
 * Exibição de mensagens e resultados na interface
 
-## 📂 Estrutura do projeto
-
-O projeto utiliza uma estrutura baseada em Maven, separando os arquivos Java, páginas XHTML e configurações necessárias para execução da aplicação.
-
 ## 🎯 Objetivo
 
 Este projeto foi desenvolvido como atividade acadêmica para colocar em prática conceitos de desenvolvimento web com Java e JSF.
@@ -31,6 +27,3 @@ Este projeto foi desenvolvido como atividade acadêmica para colocar em prática
 
 **Luiz Gustavo Costa Hamamura**
 
-Estudante de Sistemas de Informação.
-
-[GitHub](https://github.com/Luiz-Hamamura)
